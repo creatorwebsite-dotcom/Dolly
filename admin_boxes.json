@@ -1,24 +1,24 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "28 Nov 2026, 11:32:00 PM IST",
-  "last_2hr_sync_ist": "28 Nov 2026, 11:32:00 PM IST",
-  "last_2hr_sync_iso": "2026-11-28T23:31:02+05:30",
+  "updated_at": "29 Nov 2026, 04:57:23 AM IST",
+  "last_2hr_sync_ist": "29 Nov 2026, 04:57:23 AM IST",
+  "last_2hr_sync_iso": "2026-11-29T04:57:06+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 107,
-  "unseen_auto_published_count": 1084,
+  "pruned_posts_last_run": 11,
+  "unseen_auto_published_count": 1134,
   "category_counts": {
-    "latest_jobs": 273,
-    "results": 198,
-    "admit_cards": 303,
-    "answer_keys": 123,
-    "syllabus": 86,
-    "admissions": 101
+    "latest_jobs": 285,
+    "results": 208,
+    "admit_cards": 313,
+    "answer_keys": 126,
+    "syllabus": 91,
+    "admissions": 111
   },
   "trending_top_6": [
     {
       "id": "72e0bbf94048",
       "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
-      "sub": "Today Last Date",
+      "sub": "Last Date Extended",
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
