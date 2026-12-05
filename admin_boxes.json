@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "04 Dec 2026, 10:11:51 PM IST",
-  "last_2hr_sync_ist": "04 Dec 2026, 10:11:51 PM IST",
-  "last_2hr_sync_iso": "2026-12-04T22:11:39+05:30",
+  "updated_at": "05 Dec 2026, 06:08:24 AM IST",
+  "last_2hr_sync_ist": "05 Dec 2026, 06:08:24 AM IST",
+  "last_2hr_sync_iso": "2026-12-05T06:08:09+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 52,
-  "unseen_auto_published_count": 1036,
+  "pruned_posts_last_run": 209,
+  "unseen_auto_published_count": 873,
   "category_counts": {
-    "latest_jobs": 256,
-    "results": 158,
-    "admit_cards": 322,
-    "answer_keys": 94,
-    "syllabus": 100,
-    "admissions": 106
+    "latest_jobs": 214,
+    "results": 139,
+    "admit_cards": 265,
+    "answer_keys": 77,
+    "syllabus": 87,
+    "admissions": 91
   },
   "trending_top_6": [
     {
@@ -43,6 +43,15 @@
       "active": true
     },
     {
+      "id": "83f33324ac7a",
+      "title": "Railway RRB ALP Recruitment 2026: 18,799 Posts Apply Online & Exam Pattern",
+      "sub": "Syllabus",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for Railway RRB ALP Recruitment 2026: 18,799 Posts Apply Online & Exam Pattern. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
       "id": "43865d0d8e5e",
       "title": "IBPS Clerk Prelims Result 2026 Out Today",
       "sub": "Result",
@@ -57,15 +66,6 @@
       "sub": "Admit Card",
       "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
       "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "68c2721048ef",
-      "title": "IBPS Clerk Prelims Result 2026",
-      "sub": "Result",
-      "url": "https://www.ibps.in/",
-      "details": "As of 23 November 2026, the official result link has not been independently confirmed as active. Candidates should visit the recruitment page regularly to check for the latest announcement.",
       "rushScore": 125,
       "active": true
     }
