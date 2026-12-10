@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "09 Dec 2026, 07:48:13 PM IST",
-  "last_2hr_sync_ist": "09 Dec 2026, 07:48:13 PM IST",
-  "last_2hr_sync_iso": "2026-12-09T19:48:00+05:30",
+  "updated_at": "10 Dec 2026, 11:39:59 AM IST",
+  "last_2hr_sync_ist": "10 Dec 2026, 11:39:59 AM IST",
+  "last_2hr_sync_iso": "2026-12-10T11:39:30+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 1050,
+  "pruned_posts_last_run": 155,
+  "unseen_auto_published_count": 959,
   "category_counts": {
-    "latest_jobs": 267,
-    "results": 173,
-    "admit_cards": 303,
-    "answer_keys": 122,
-    "syllabus": 87,
-    "admissions": 98
+    "latest_jobs": 239,
+    "results": 153,
+    "admit_cards": 261,
+    "answer_keys": 128,
+    "syllabus": 83,
+    "admissions": 95
   },
   "trending_top_6": [
     {
@@ -52,11 +52,11 @@
       "active": true
     },
     {
-      "id": "e6c32d210a81",
-      "title": "Allahabad High Court quashes result of UPPSC PCS-2025 Preliminary Examination | 27 November 2026",
+      "id": "36b9bb7fea86",
+      "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
       "sub": "Today Last Date",
-      "url": "https://uppsc.up.nic.in",
-      "details": "Official notification for Allahabad High Court quashes result of UPPSC PCS-2025 Preliminary Examination | 27 November 2026. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+      "details": "Application Fee For General, OBC, EWS : ₹ 750/- For SC / ST, PwBD : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
       "rushScore": 122,
       "active": true
     },
