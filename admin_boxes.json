@@ -1,18 +1,18 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "11 Dec 2026, 11:12:16 PM IST",
-  "last_2hr_sync_ist": "11 Dec 2026, 11:12:16 PM IST",
-  "last_2hr_sync_iso": "2026-12-11T23:12:04+05:30",
+  "updated_at": "12 Dec 2026, 02:45:25 PM IST",
+  "last_2hr_sync_ist": "12 Dec 2026, 02:45:25 PM IST",
+  "last_2hr_sync_iso": "2026-12-12T14:45:13+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 55,
-  "unseen_auto_published_count": 958,
+  "pruned_posts_last_run": 189,
+  "unseen_auto_published_count": 814,
   "category_counts": {
-    "latest_jobs": 236,
-    "results": 155,
-    "admit_cards": 244,
-    "answer_keys": 137,
-    "syllabus": 92,
-    "admissions": 94
+    "latest_jobs": 193,
+    "results": 133,
+    "admit_cards": 207,
+    "answer_keys": 132,
+    "syllabus": 80,
+    "admissions": 69
   },
   "trending_top_6": [
     {
@@ -31,6 +31,15 @@
       "url": "https://cgrs.ibps.in/",
       "details": "The IBPS Clerk recruitment process is being conducted for 11,663 Customer Service Associate vacancies in participating public sector banks. Candidates who qualify in the preliminary examination will be eligible to appear for the mains examination scheduled for 27 December 2026. The direct result link will be available below once IBPS officially activates it.",
       "rushScore": 125,
+      "active": true
+    },
+    {
+      "id": "2738163df341",
+      "title": "CTET 12th Dec 2026 Answer Key CDP Paper-02 by Himanshi Singh",
+      "sub": "Today Last Date",
+      "url": "https://ctet.nic.in",
+      "details": "Official notification for CTET 12th Dec 2026 Answer Key CDP Paper-02 by Himanshi Singh. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 122,
       "active": true
     },
     {
@@ -57,15 +66,6 @@
       "sub": "Result",
       "url": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
       "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS RRB PO Prelims Result 2026 on 11 December 2026. Candidates who appeared for the Officer Scale I Preliminary Examination under CRP RRBs-XV can check their qualifying status through the official website, ibps.in.",
-      "rushScore": 118,
-      "active": true
-    },
-    {
-      "id": "b0efc55b7458",
-      "title": "UP Police Constable Form (2954 Posts)",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
-      "details": "Application Fee For General/ EWS/ OBC : ₹ 500/- For SC / ST : ₹ 400/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
       "rushScore": 118,
       "active": true
     }
